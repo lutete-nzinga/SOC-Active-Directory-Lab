@@ -24,8 +24,17 @@ The network architecture is modeled after an institutional environment (**Angola
 
 ![DHCP Head Office Scope](images/03-dhcp-head-office-scope.png)
 
-## 4. Next Phases (In Progress)
-* [ ] Join Windows Client workstation (`CLIENT01`) to `educa.local` via DHCP
+## 4. Client Workstation Integration (CLIENT01)
+
+1. **Dynamic IP & DNS Resolution:** Joined Windows 10 Pro workstation (`CLIENT01`) to the `educa.local` domain, verifying automatic IP assignment (`192.168.10.50`) from the Head Office DHCP scope and DNS resolution via `192.168.10.10`.
+2. **Active Directory Registration:** Verified `CLIENT01` computer object registration inside the `educa.local` domain container.
+
+![CLIENT01 Domain IP Configuration](04-client01-domain-ipconfig.png)
+
+![CLIENT01 in Active Directory](images/05-aduc-client01-joined.png)
+
+## 5. Next Phases (In Progress)
+* [x] Join Windows Client workstation (`CLIENT01`) to `educa.local` via DHCP
 * [ ] Deploy **Microsoft Sysmon** with `SwiftOnSecurity` configuration for granular endpoint telemetry
 * [ ] Simulate brute-force authentication attacks and analyze **Windows Security Event ID 4625**
 * [ ] Conduct vulnerability scanning and packet inspection using **Nmap** and **Wireshark**
