@@ -28,7 +28,7 @@ The network architecture is modeled after an institutional environment (**Angola
 
 1. **Dynamic IP & DNS Resolution:** Joined Windows 10 Pro workstation (`CLIENT01`) to the `educa.local` domain, verifying automatic IP assignment (`192.168.10.50`) from the Head Office DHCP scope and DNS resolution via `192.168.10.10`.
 
-![CLIENT01 Domain IP Configuration](04-client01-domain-ipconfig.png)
+![CLIENT01 Domain IP Configuration](images/04-client01-domain-ipconfig.png)
 
 2. **Active Directory Registration:** Verified `CLIENT01` computer object registration inside the `educa.local` domain container.
 
