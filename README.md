@@ -34,7 +34,7 @@ The network architecture is modeled after an institutional environment (**Angola
 
 ![CLIENT01 in Active Directory](images/05-aduc-client01-joined.png)
 
-## 5. Client Workstation Integration (CLIENT01)
+## 5. Organizational Units, Security Groups & Group Policy (GPO) Hardening
 
 1. **Tiered OU Architecture (Angola Educa+):** Structured Active Directory into departmental sub-OUs (Finance, IT, Staff, and Workstations), moving `CLIENT01` to Workstations and creating role-based domain users (`asilverio`, `vtomas`) and Global Security Groups (`GS_Finance_Users`).
 
