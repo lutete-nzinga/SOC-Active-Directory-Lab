@@ -62,11 +62,19 @@ The network architecture is modeled after an institutional environment (**Angola
 
 ![DNS nslookup Verification](images/12-dns-nslookup-verification.png)
 
-## 7. Next Phases (In Progress)
+## 7. Endpoint Telemetry (Sysmon) & Brute-Force Detection
+
+1. **Sysmon Telemetry Deployment:** Installed Microsoft Sysmon (`Sysmon64`) on `DC01` using the community `SwiftOnSecurity` configuration to capture granular process, network, and DNS events.
+![Sysmon Service and Operational Logs](images/13-sysmon-service-logs.png)
+
+2. **SMB Brute-Force Attack & Detection (Event ID 4625):** Executed rapid failed SMB logons from `CLIENT01` (`192.168.10.50`) against `EDUCA\asilverio`, correlating burst `4625` audit failures (`Logon Type 3`, sub-status `0xC000006A`) via PowerShell and Event Viewer.
+![Brute Force Detection Event ID 4625](images/14-brute-force-detection-4625.png)
+
+## 8. Next Phases (In Progress)
 * [x] Join Windows Client workstation (`CLIENT01`) to `educa.local` via DHCP
 * [x] Design Active Directory OU hierarchy (Angola Educa+), security groups, and least-privilege GPOs
 * [x] Configure DHCP reservations and custom internal DNS A / CNAME records
-* [ ] Deploy **Microsoft Sysmon** with `SwiftOnSecurity` configuration for granular endpoint telemetry
-* [ ] Simulate brute-force authentication attacks and analyze **Windows Security Event ID 4625**
+* [x] Deploy **Microsoft Sysmon** with `SwiftOnSecurity` configuration for granular endpoint telemetry
+* [x] Simulate brute-force authentication attacks and analyze **Windows Security Event ID 4625**
 * [ ] Conduct vulnerability scanning and packet inspection using **Nmap** and **Wireshark**
 * [ ] Perform **STRIDE threat modeling** and document defensive mitigations
