@@ -6,12 +6,12 @@ This lab simulates an enterprise internal network environment built from scratch
 The network architecture is modeled after an institutional environment (**Angola Educa+**) to evaluate network services, attack surfaces, and defensive mitigations.
 
 ## 2. Lab Topology & Network Architecture
-* **Hypervisor:** Oracle VM VirtualBox
+* **Hypervisor:** VMware Workstation Pro
 * **Domain Controller:** `DC01` (Windows Server 2022 Standard Evaluation)
 * **Active Directory Forest / Root Domain:** `educa.local`
 * **Network Segmentation (Dual-NIC Setup):**
-  * **Adapter 1 (`WAN - Internet`):** VirtualBox NAT (`10.0.2.15/24`) for controlled internet access and updates.
-  * **Adapter 2 (`LAN - Internal`):** Isolated VirtualBox Internal Network (`192.168.10.10/24`) with no default gateway to safely contain simulated attacks.
+  * **Adapter 1 (`WAN - Internet`):** VMware Workstation Pro NAT (`10.0.2.15/24`) for controlled internet access and updates.
+  * **Adapter 2 (`LAN - Internal`):** Isolated VMware Workstation Pro Internal Network (`192.168.10.10/24`) with no default gateway to safely contain simulated attacks.
 
 ![Server Manager Configuration](images/01-server-manager-roles.png)
 
